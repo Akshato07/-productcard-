@@ -1,3 +1,40 @@
+# ProductCard React Component Example
+
+This project demonstrates a simple `ProductCard` React component that displays product information using props. The component is reusable and can be rendered dynamically with different product data.
+
+## Features
+
+- **Reusable Card Component**: Displays product name, price, and stock status.
+- **Dynamic Rendering**: Easily render multiple products by passing different props.
+- **Simple Styling**: Clean and minimal card layout using inline styles.
+
+## Usage
+
+1. **ProductCard Component**
+
+````jsx
+import React from 'react';
+
+function ProductCard({ name, price, inStock }) {
+  return (
+    <div style={{
+      border: '1px solid #ccc',
+      borderRadius: '8px',
+      padding: '16px',
+      margin: '8px',
+      width: '220px',
+      boxShadow: '0 2px 8px #eee'
+    }}>
+      <h2>{name}</h2>
+      <p>Price: <strong>${price}</strong></p>
+      <p>Status: {inStock ? <span style={{color: 'green'}}>In Stock</span> : <span style={{color: 'red'}}>Out of Stock</span>}</p>
+    </div>
+  );
+}
+
+export default ProductCard;
+````
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
